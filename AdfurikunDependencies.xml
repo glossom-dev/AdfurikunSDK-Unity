@@ -40,79 +40,79 @@
 <!-- iOS -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Core"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunSDK" />
   </remoteSwiftPackage>
   <!-- AdMob -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-AdMob"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunAdMob" />
   </remoteSwiftPackage>
   <!-- Afio-->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Afio"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunAfio" />
   </remoteSwiftPackage>
   <!-- AppLovin -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-AppLovin"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunAppLovin" />
   </remoteSwiftPackage>
   <!-- Five -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Five"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunFive" />
   </remoteSwiftPackage>
   <!-- Fyber -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Fyber"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunFyber" />
   </remoteSwiftPackage>
   <!-- InMobi -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-InMobi"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunInMobi" />
   </remoteSwiftPackage>
   <!-- Maio -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Maio"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunMaio" />
   </remoteSwiftPackage>
   <!-- Mintegral -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Mintegral"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunMintegral" />
   </remoteSwiftPackage>
   <!-- Pangle -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Pangle"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunPangle" />
   </remoteSwiftPackage>
   <!-- UnityAds-->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-UnityAds"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunUnityAds" />
   </remoteSwiftPackage>
   <!-- Vungle -->
   <remoteSwiftPackage
     url="https://github.com/glossom-dev/Adfurikun-SPM-Vungle"
-    version="4.5.0">
+    version="4.5.1">
     <swiftPackage name="AdfurikunVungle" />
   </remoteSwiftPackage>
   <!-- AdMobMediation -->
 <!--  <remoteSwiftPackage-->
 <!--    url="https://github.com/glossom-dev/Adfurikun-SPM-AdMob-Mediation"-->
-<!--    version="4.5.0">-->
+<!--    version="4.5.1">-->
 <!--    <swiftPackage name="AdfurikunAdMobMediation" />-->
 <!--  </remoteSwiftPackage>-->
 </dependencies>
